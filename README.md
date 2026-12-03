@@ -1,20 +1,43 @@
-# Danyal Shah
+# Hi, I'm Danyal Shah 👋
 
-Software Developer · AI and NLP · Islamabad, Pakistan
+**Software Engineer · Applied AI & NLP · Islamabad, Pakistan**
 
-I build software in C++, TypeScript and Vue. I graduated from COMSATS University Islamabad, Wah Campus, with a BS in Computer Science, a 3.98/4.00 CGPA, the Campus Gold Medal and the Institute Silver Medal.
+I build production features for **ZCAD**, a web CAD platform, at **Shanghai Zixel Technologies** (C++, TypeScript / Vue 3, Protocol Buffers). I graduated from COMSATS University Islamabad with a **BS in Computer Science (Data Science)**, a **3.98 / 4.00 CGPA** and the **Campus Gold Medal**.
 
-My research interest is the reliability of predictions and explanations on code-mixed Urdu–English text. Can a model recognize the same sentiment after a spelling change? Does its explanation still point to the same evidence?
+My research interest: **are NLP models reliable on the way Pakistanis actually write?** Roman Urdu has no standard spelling and is often mixed with English. I want to measure whether a model's predictions, and its explanations, stay the same when only the spelling or language mix changes.
 
-[Portfolio](https://danyal-shah-tech.github.io/) · [LinkedIn](https://www.linkedin.com/in/danyal-shah-cs/)
+🎓 Applying for fully funded MS programmes (Fall 2027) · 💼 Open to AI / NLP and software engineering roles
 
-## Explore my work
+[Portfolio](https://danyal-shah-tech.github.io/) · [LinkedIn](https://www.linkedin.com/in/danyal-shah-cs/) · [Academic CV](https://danyal-shah-tech.github.io/assets/Danyal_Shah_Academic_CV.pdf) · [Industry CV](https://danyal-shah-tech.github.io/assets/Danyal_Shah_Industry_CV.pdf) · danialshah989@gmail.com
 
-| Project | What to look for |
+---
+
+## Featured work
+
+| Project | What it shows |
 |---|---|
-| [Study Sphere walkthrough](https://danyal-shah-tech.github.io/study-sphere.html) | A Flutter app turns notes into summaries and quizzes. Our two-person team earned 2nd place in the CS Software Project category at CUI Wah Open House 2025. I led testing across 21 core-feature test cases. |
-| [Document summarization with RAG](https://github.com/Danyal-Shah-tech/Summarization_using_RAG/blob/main/sample_output.markdown) | Compare retrieved passages with generated summaries for three PDFs, including a case where figure labels enter the extracted text. |
-| [Loan approval prediction](https://github.com/Danyal-Shah-tech/Loan-Approval-Prediction) | Compare four classifiers on historical approval decisions. Random forest reached 98.05% test accuracy in the saved notebook. |
-| [Retail analytics](https://github.com/Danyal-Shah-tech/Elevvo-Internship-Tasks) | Inspect customer segments, seasonal sales patterns and the notebooks behind the charts. |
+| **[Study Sphere](https://danyal-shah-tech.github.io/study-sphere.html)** · Flutter, Firebase, Gemini API | AI study app that turns students' notes into summaries and quizzes. **2nd place, CS Software Project, CUI Wah Open House 2025.** I wrote the requirements and UML and led system testing (21 test cases). [Demo video](https://www.youtube.com/watch?v=IlrLBcQi86M) |
+| **[Greeklish vs English classifier](https://github.com/Danyal-Shah-tech/CodeX_AI_Technical_Assesment)** · scikit-learn | Detects romanised Greek vs English in forum text I scraped. **Accuracy 0.949, macro F1 0.949**, with a reproducible evaluation script and an error analysis of slang, code-mixing and label noise. |
+| **[Roman Urdu reliability](https://github.com/Danyal-Shah-tech/roman-urdu-robustness)** · research in progress | Starter code for my proposed master's research: a Roman Urdu sentiment baseline, LIME explanation-stability checks and a spelling-variant demo, with an open roadmap. |
+| **[PDF summarisation with RAG](https://github.com/Danyal-Shah-tech/Summarization_using_RAG)** · MiniLM, FAISS, BART | Retrieves relevant passages from a PDF and summarises them, with sample outputs that show where PDF extraction breaks the evidence. |
+| **[Loan approval prediction](https://github.com/Danyal-Shah-tech/Loan-Approval-Prediction)** · scikit-learn | Compares four classifiers on 4,269 applications and discusses why accuracy alone isn't enough on imbalanced data. |
+| **[Retail analytics](https://github.com/Danyal-Shah-tech/Elevvo-Internship-Tasks)** · pandas | RFM customer segmentation, retail time series and EDA from my Elevvo Pathways internship. |
 
-**Tools** · Python · Transformers · scikit-learn · C++ · TypeScript · Vue 3 · Flutter · Firebase · Git
+**Case studies on my portfolio:** [tracing data loss in a production CAD platform](https://danyal-shah-tech.github.io/data-loss.html) · [explanation stability in LLM spam detection](https://danyal-shah-tech.github.io/research.html)
+
+## Experience
+
+- **Software Developer**, Shanghai Zixel Technologies (Feb 2026 – present): 50+ features and bug fixes in ZCAD's piping and assembly module; eliminated 5+ classes of user data loss by tracing rejected saves through server logs
+- **Full-Stack Developer Intern**, NACTA, Government of Pakistan (Jan – Feb 2026): React app processing 50+ files per batch, cutting days of manual data entry to hours
+- **Research Assistant**, COMSATS Wah (2025): LLM-based spam classification and LIME explanation-stability tests with Dr. Ammara Zamir
+- **Data Analyst Intern**, COMSATS Wah and Elevvo Pathways (2025)
+
+## Tools
+
+**Languages:** Python · C++ · TypeScript · SQL · Dart
+**ML / NLP:** scikit-learn · pandas · Hugging Face Transformers · Sentence-Transformers · FAISS · LIME · Gemini API
+**Software:** Vue 3 · React · Flutter · Firebase · Protocol Buffers · Git · GitLab CI
+
+## Recognition
+
+Campus Gold Medal and Institute Silver Medal, COMSATS · 2nd place, CUI Wah Open House 2025 · Top Performer, Generative AI Application Developer programme (2025) · Code in Place, Stanford (2024) · Aspire Leaders Program (2024) · [Certificates](Achievements/)
