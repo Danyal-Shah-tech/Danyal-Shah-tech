@@ -4,7 +4,7 @@
 
 I build production features for **ZCAD**, a web CAD platform, at **Shanghai Zixel Technologies** (C++, TypeScript / Vue 3, Protocol Buffers). I graduated from COMSATS University Islamabad with a **BS in Computer Science (Data Science)**, a **3.98 / 4.00 CGPA** and the **Campus Gold Medal**.
 
-My research interest: **are NLP models reliable on the way Pakistanis actually write?** Roman Urdu has no standard spelling and is often mixed with English. I want to measure whether a model's predictions, and its explanations, stay the same when only the spelling or language mix changes.
+My research interests: **NLP, LLMs, machine learning and data mining**, and how well models hold up on real-world, messy data. I am open to research directions across these areas.
 
 🎓 Applying for fully funded MS programmes (Fall 2027) · 💼 Open to AI / NLP and software engineering roles
 
@@ -18,7 +18,7 @@ My research interest: **are NLP models reliable on the way Pakistanis actually w
 |---|---|
 | **[Study Sphere](https://github.com/Danyal-Shah-tech/StudySphere)** · Flutter, Firebase, Gemini API | AI study app that turns students' notes into summaries and quizzes. **2nd place, CS Software Project, CUI Wah Open House 2025.** I wrote the requirements and UML and led system testing (21 test cases). [Demo video](https://www.youtube.com/watch?v=IlrLBcQi86M) · [Case study](https://danyal-shah-tech.github.io/study-sphere.html) |
 | **[Greeklish vs English classifier](https://github.com/Danyal-Shah-tech/greeklish-english-classifier)** · scikit-learn | Detects romanised Greek vs English in forum text I scraped. **Accuracy 0.949, macro F1 0.949**, with a reproducible evaluation script and an error analysis of slang, code-mixing and label noise. |
-| **[Roman Urdu reliability](https://github.com/Danyal-Shah-tech/roman-urdu-reliability)** · research in progress | Starter code for my proposed master's research: a Roman Urdu sentiment baseline, LIME explanation-stability checks and a spelling-variant demo, with an open roadmap. |
+| **[Roman Urdu reliability](https://github.com/Danyal-Shah-tech/roman-urdu-reliability)** · side project | Exploratory starter code: a Roman Urdu sentiment baseline, LIME explanation-stability checks and a spelling-variant demo, with an open roadmap. |
 | **[PDF summarisation with RAG](https://github.com/Danyal-Shah-tech/Summarization_using_RAG)** · MiniLM, FAISS, BART | Retrieves relevant passages from a PDF and summarises them, with sample outputs that show where PDF extraction breaks the evidence. |
 | **[Loan approval prediction](https://github.com/Danyal-Shah-tech/Loan-Approval-Prediction)** · scikit-learn | Compares four classifiers on 4,269 applications and discusses why accuracy alone isn't enough on imbalanced data. |
 | **[Retail analytics](https://github.com/Danyal-Shah-tech/Elevvo-Internship-Tasks)** · pandas | RFM customer segmentation, retail time series and EDA from my Elevvo Pathways internship. |
