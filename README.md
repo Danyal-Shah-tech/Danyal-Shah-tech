@@ -28,7 +28,7 @@ My research interests: **NLP, LLMs, machine learning and data mining**, and how 
 ## Experience
 
 - **Software Developer**, Shanghai Zixel Technologies (Feb 2026 – present): Best Employee of the Month (Aug 2026); 50+ features and bug fixes in ZCAD's piping and assembly module; eliminated 5+ classes of user data loss by tracing rejected saves through server logs
-- **Full-Stack Developer Intern**, NACTA, Government of Pakistan (Jan – Feb 2026): React app processing 50+ files per batch, cutting days of manual data entry to hours
+- **Full-Stack Developer Intern**, AI Centre of Excellence, NIFTAC (under NACTA), Government of Pakistan (Jan – Feb 2026): React app processing 50+ files per batch, cutting days of manual data entry to hours
 - **Data Analyst Intern**, COMSATS Wah and Elevvo Pathways (2025)
 
 ## Tools
