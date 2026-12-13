@@ -23,13 +23,12 @@ My research interest: **are NLP models reliable on the way Pakistanis actually w
 | **[Loan approval prediction](https://github.com/Danyal-Shah-tech/Loan-Approval-Prediction)** · scikit-learn | Compares four classifiers on 4,269 applications and discusses why accuracy alone isn't enough on imbalanced data. |
 | **[Retail analytics](https://github.com/Danyal-Shah-tech/Elevvo-Internship-Tasks)** · pandas | RFM customer segmentation, retail time series and EDA from my Elevvo Pathways internship. |
 
-**Case studies on my portfolio:** [tracing data loss in a production CAD platform](https://danyal-shah-tech.github.io/data-loss.html) · [explanation stability in LLM spam detection](https://danyal-shah-tech.github.io/research.html)
+**Case studies on my portfolio:** [tracing data loss in a production CAD platform](https://danyal-shah-tech.github.io/data-loss.html) · [Study Sphere](https://danyal-shah-tech.github.io/study-sphere.html)
 
 ## Experience
 
-- **Software Developer**, Shanghai Zixel Technologies (Feb 2026 – present): 50+ features and bug fixes in ZCAD's piping and assembly module; eliminated 5+ classes of user data loss by tracing rejected saves through server logs
+- **Software Developer**, Shanghai Zixel Technologies (Feb 2026 – present): Best Employee of the Month (Aug 2026); 50+ features and bug fixes in ZCAD's piping and assembly module; eliminated 5+ classes of user data loss by tracing rejected saves through server logs
 - **Full-Stack Developer Intern**, NACTA, Government of Pakistan (Jan – Feb 2026): React app processing 50+ files per batch, cutting days of manual data entry to hours
-- **Research Assistant**, COMSATS Wah (2025): LLM-based spam classification and LIME explanation-stability tests with Dr. Ammara Zamir
 - **Data Analyst Intern**, COMSATS Wah and Elevvo Pathways (2025)
 
 ## Tools
@@ -40,4 +39,4 @@ My research interest: **are NLP models reliable on the way Pakistanis actually w
 
 ## Recognition
 
-Campus Gold Medal and Institute Silver Medal, COMSATS · 2nd place, CUI Wah Open House 2025 · Top Performer, Generative AI Application Developer programme (2025) · Code in Place, Stanford (2024) · Aspire Leaders Program (2024) · [Certificates](Achievements/)
+Best Employee of the Month, Zixel (Aug 2026) · Campus Gold Medal and Institute Silver Medal, COMSATS · 2nd place, CUI Wah Open House 2025 · Top Performer, Generative AI Application Developer programme (2025) · Code in Place, Stanford (2024) · Aspire Leaders Program (2024) · [Certificates](Achievements/)
