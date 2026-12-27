@@ -16,6 +16,7 @@ My research interests: **NLP, LLMs, machine learning and data mining**, and how 
 
 | Project | What it shows |
 |---|---|
+| **[Mohar](https://mohar-cards.vercel.app)** · Next.js, TypeScript, FastAPI, Postgres | **Live app.** Upload a shop's orders and see which customers have gone quiet, each with their own stamp card and a WhatsApp message ready in English or Roman Urdu. Reads 100,000 orders in about a second. [Code](https://github.com/Danyal-Shah-tech/mohar) |
 | **[Study Sphere](https://github.com/Danyal-Shah-tech/StudySphere)** · Flutter, Firebase, Gemini API | AI study app that turns students' notes into summaries and quizzes. **2nd place, CS Software Project, CUI Wah Open House 2025.** I wrote the requirements and UML and led system testing (21 test cases). [Demo video](https://www.youtube.com/watch?v=IlrLBcQi86M) · [Case study](https://danyal-shah-tech.github.io/study-sphere.html) |
 | **[Greeklish vs English classifier](https://github.com/Danyal-Shah-tech/greeklish-english-classifier)** · scikit-learn | Detects romanised Greek vs English in forum text I scraped. **Accuracy 0.949, macro F1 0.949**, with a reproducible evaluation script and an error analysis of slang, code-mixing and label noise. |
 | **[Roman Urdu reliability](https://github.com/Danyal-Shah-tech/roman-urdu-reliability)** · side project | Exploratory starter code: a Roman Urdu sentiment baseline, LIME explanation-stability checks and a spelling-variant demo, with an open roadmap. |
